@@ -1,4 +1,6 @@
-# Arcane Connect
+# ArcanePlayConnect
+
+> **Release:** `0.1.0-alpha.1` — Alpha, work in progress. See [CHANGELOG.md](CHANGELOG.md).
 
 A Windows desktop app that connects **TikTok Live events** to a **Minecraft server**,
 with stream overlays for OBS / TikTok Studio.

@@ -10,7 +10,7 @@
   <Identity
     Name="43162319-6886-4318-9bc4-23a4904eba22"
     Publisher="CN=Isekaig0ds"
-    Version="1.0.0.0" />
+    Version="0.1.0.1" />
 
   <mp:PhoneIdentity PhoneProductId="43162319-6886-4318-9bc4-23a4904eba22" PhonePublisherId="00000000-0000-0000-0000-000000000000"/>
 
